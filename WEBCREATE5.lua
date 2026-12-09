@@ -49,7 +49,7 @@ local function isPlayerModel(m) return Players:GetPlayerFromCharacter(m) ~= nil 
 
 -- ─────────────────────────────────────────────── avatar
 local AVATAR_FILE     = "webcreate_avatar.png"
-local AVATAR_URL      = "" -- pega aquí el link raw de tu foto (ej: https://raw.githubusercontent.com/usuario/repo/main/avatar.png)
+local AVATAR_URL      = "https://raw.githubusercontent.com/pilonietaluisroberto542-cloud/WEBCREATEV5.2/c9e94e8c1dfca81706a1807f53557ffdfcec59e1/webcreate_avatar.png" -- pega aquí el link raw de tu foto (ej: https://raw.githubusercontent.com/usuario/repo/main/avatar.png)
 local AVATAR_FALLBACK = "rbxassetid://13347535978"
 
 local function loadAvatar()
